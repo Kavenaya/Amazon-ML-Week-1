@@ -1,0 +1,29 @@
+# 1. Variables and data types
+name = "Student"
+age = 20
+percentage = 85.5
+
+print("Name:", name)
+print("Age:", age)
+print("Percentage:", percentage)
+
+# 2. Conditional statement
+mark = 85
+
+if mark >= 50:
+    print("Result: Pass")
+else:
+    print("Result: Fail")
+
+# 3. Loop
+print("Numbers from 1 to 5:")
+
+for i in range(1, 6):
+    print(i)
+
+# 4. While loop
+count = 1
+
+while count <= 5:
+    print("Count:", count)
+    count += 1
